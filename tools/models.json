@@ -1,0 +1,3311 @@
+[
+  {
+    "file": "AccountDeletionRequest.js",
+    "modelName": "AccountDeletionRequest",
+    "collection": "accountdeletionrequests",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userId",
+        "type": "ObjectId",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": true
+      },
+      {
+        "name": "userType",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": [
+          "trader",
+          "farmer"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "userEmail",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "userName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "reason",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"pending\"",
+        "required": false,
+        "enums": [
+          "pending",
+          "approved",
+          "rejected"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "requestedAt",
+        "type": "Date",
+        "ref": null,
+        "def": "Date.now",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "approvedAt",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "approvedBy",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "rejectionReason",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "deletedAt",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Addrequirement.js",
+    "modelName": "requirement",
+    "collection": "requirements",
+    "timestamps": false,
+    "fields": [
+      {
+        "name": "vendorId",
+        "type": "ObjectId",
+        "ref": "Farmer",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "refre",
+        "type": "String",
+        "ref": null,
+        "def": "\"farmer\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "offeredQuantity",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "offeredPricePerUnit",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "note",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "inventoryAdded",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "rejectionMessage",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "vendorStatus",
+        "type": "String",
+        "ref": null,
+        "def": "\"pending\"",
+        "required": false,
+        "enums": [
+          "pending",
+          "accepted",
+          "rejected",
+          "completed",
+          "withdrawn"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "createdAt",
+        "type": "Date",
+        "ref": null,
+        "def": "Date.now",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "updatedAt",
+        "type": "Date",
+        "ref": null,
+        "def": "Date.now",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "acceptedAt",
+        "type": "Date",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Admin.js",
+    "modelName": "admin",
+    "collection": "admins",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "email",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "password",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Banner.js",
+    "modelName": "Banner",
+    "collection": "banners",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "title",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "description",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "imageUrl",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "videoUrl",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "'inactive'",
+        "required": false,
+        "enums": [
+          "active",
+          "inactive"
+        ],
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Bid.js",
+    "modelName": "Bid",
+    "collection": "bids",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "userName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "productId",
+        "type": "ObjectId",
+        "ref": "Product",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "productSnapshot",
+        "type": "Mixed",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidPricePerBag",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "quantityBags",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "advanceAmount",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "totalAmount",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "dueAmount",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidType",
+        "type": "String",
+        "ref": null,
+        "def": "\"NORMAL\"",
+        "required": false,
+        "enums": [
+          "NORMAL",
+          "LOCK"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"pending\"",
+        "required": false,
+        "enums": [
+          "pending",
+          "vendor_accepted",
+          "admin_approved",
+          "rejected",
+          "inactive",
+          "vendor_rejected"
+        ],
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "BidTime.js",
+    "modelName": "Bidtime",
+    "collection": "bidtimes",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "biddingStartTime",
+        "type": "String",
+        "ref": null,
+        "def": "\"11:00\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "biddingEndTime",
+        "type": "String",
+        "ref": null,
+        "def": "\"20:00\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Category.js",
+    "modelName": "Category",
+    "collection": "categories",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "Categoryname",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "Categoryimage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Coupon.js",
+    "modelName": "Coupon",
+    "collection": "coupons",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "couponName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "couponCode",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": true,
+        "index": false
+      },
+      {
+        "name": "discount",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "description",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Dailymarketprice.js",
+    "modelName": "DailyMarketPrice",
+    "collection": "dailymarketprices",
+    "timestamps": false,
+    "fields": [
+      {
+        "name": "dailycategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "unitType",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "price",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "tc",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Dailynarketcategory.js",
+    "modelName": "DailyMarketCategory",
+    "collection": "dailymarketcategories",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "categoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "dailycategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Deleteuser.js",
+    "modelName": "DeleteUser",
+    "collection": "deleteusers",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "userMobileNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "email",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "type",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "reason",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "EmailOtp.js",
+    "modelName": "EmailOtp",
+    "collection": "emailotps",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "email",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": true
+      },
+      {
+        "name": "otp",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "userType",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": [
+          "farmer",
+          "trader"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "expiresAt",
+        "type": "Date",
+        "ref": null,
+        "def": "() => new Date(Date.now() + 10 * 60 * 1000)",
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": [
+      {
+        "keys": "{ expiresAt: 1 }",
+        "opts": "{ expireAfterSeconds: 0 }"
+      }
+    ]
+  },
+  {
+    "file": "Farmer.js",
+    "modelName": "Farmer",
+    "collection": "farmers",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userType",
+        "type": "String",
+        "ref": null,
+        "def": "'coffee_grower'",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "email",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "password",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "mobileNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "country",
+        "type": "String",
+        "ref": null,
+        "def": "\"India\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "state",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "district",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "townVillage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "pincode",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "address",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "termsAccepted",
+        "type": "Boolean",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "firstName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "lastName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarFront",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarBack",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "businessName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "panNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "gstNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "panImage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "gstImage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "registrationDocs",
+        "type": "String[]",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "gstVerifiedData",
+        "type": "Object",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidLimit",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "currentPlanId",
+        "type": "ObjectId",
+        "ref": "Plan",
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "currentPlanName",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planDurationDays",
+        "type": "Number",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subscriptionStartDate",
+        "type": "Date",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subscriptionEndDate",
+        "type": "Date",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"Inactive\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "fcmToken",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "profileData",
+        "type": "Mixed",
+        "ref": null,
+        "def": "{",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "deletionRequested",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "deletionRequestedAt",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "deletionStatus",
+        "type": "String",
+        "ref": null,
+        "def": "\"active\"",
+        "required": false,
+        "enums": [
+          "active",
+          "pending_deletion",
+          "deleted"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarVerified",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarVerifiedAt",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarDob",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarGender",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarAddress",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarDistrict",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarState",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarPincode",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarPhoto",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "profileImage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Farmerbanner.js",
+    "modelName": "farmerBanner",
+    "collection": "farmerbanners",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "title",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "description",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "imageUrl",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "videoUrl",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "'inactive'",
+        "required": false,
+        "enums": [
+          "active",
+          "inactive"
+        ],
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "FarmerSubscription.js",
+    "modelName": "FarmerSubscription",
+    "collection": "farmersubscriptions",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "farmerId",
+        "type": "ObjectId",
+        "ref": "Farmer",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planId",
+        "type": "ObjectId",
+        "ref": "Plan",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planName",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "amount",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidLimitCount",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "startDate",
+        "type": "Date",
+        "ref": null,
+        "def": "Date.now",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "endDate",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "razorpayOrderId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": true,
+        "index": false
+      },
+      {
+        "name": "razorpayPaymentId",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "razorpaySignature",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"pending\"",
+        "required": false,
+        "enums": [
+          "pending",
+          "completed",
+          "expired",
+          "cancelled"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "paymentProvider",
+        "type": "String",
+        "ref": null,
+        "def": "\"razorpay\"",
+        "required": false,
+        "enums": [
+          "razorpay",
+          "apple_iap"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "platform",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": [
+          "android",
+          "ios",
+          "web"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "paymentStatus",
+        "type": "String",
+        "ref": null,
+        "def": "\"pending\"",
+        "required": false,
+        "enums": [
+          "pending",
+          "completed",
+          "failed"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subscriptionStatus",
+        "type": "String",
+        "ref": null,
+        "def": "\"active\"",
+        "required": false,
+        "enums": [
+          "active",
+          "inactive",
+          "expired",
+          "cancelled"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "appleProductId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "appleTransactionId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": true
+      },
+      {
+        "name": "appleReceipt",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Favurite.js",
+    "modelName": "Favorite",
+    "collection": "favorites",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "productId",
+        "type": "ObjectId",
+        "ref": "Product",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": [
+      {
+        "keys": "{ userId: 1, productId: 1 }",
+        "opts": "{ unique: true }"
+      }
+    ]
+  },
+  {
+    "file": "MarketPriceTime.js",
+    "modelName": "MarketPriceTime",
+    "collection": "marketpricetimes",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "time",
+        "type": "String",
+        "ref": null,
+        "def": "\"14:00\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "updatedBy",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Notification.js",
+    "modelName": "InAppNotification",
+    "collection": "inappnotifications",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": true
+      },
+      {
+        "name": "notificationType",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": true
+      },
+      {
+        "name": "thumbnailTitle",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "message",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"unread\"",
+        "required": false,
+        "enums": [
+          "unread",
+          "read"
+        ],
+        "unique": false,
+        "index": true
+      },
+      {
+        "name": "metaData",
+        "type": "Object",
+        "ref": null,
+        "def": "{",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "notifyTo",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": [
+          "admin",
+          "customer",
+          "vendor"
+        ],
+        "unique": false,
+        "index": true
+      }
+    ],
+    "indexes": [
+      {
+        "keys": "{ notifyTo: 1, createdAt: -1 }",
+        "opts": null
+      },
+      {
+        "keys": "{ createdAt: 1 }",
+        "opts": "{ expires: 60 * 60 * 24 * 30 }"
+      }
+    ]
+  },
+  {
+    "file": "Otp.js",
+    "modelName": "Otp",
+    "collection": "otps",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "mobileNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": true
+      },
+      {
+        "name": "otp",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "expiresAt",
+        "type": "Date",
+        "ref": null,
+        "def": "() => new Date(Date.now() + 30 * 1000)",
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": true
+      }
+    ],
+    "indexes": [
+      {
+        "keys": "{ expiresAt: 1 }",
+        "opts": "{ expireAfterSeconds: 0 }"
+      }
+    ]
+  },
+  {
+    "file": "Payment.js",
+    "modelName": "Payment",
+    "collection": "payments",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userId",
+        "type": "ObjectId",
+        "ref": "Trader",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "productId",
+        "type": "ObjectId",
+        "ref": "Product",
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "amount",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "paymentId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "orderId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"success\"",
+        "required": false,
+        "enums": [
+          "success",
+          "failed"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "purpose",
+        "type": "String",
+        "ref": null,
+        "def": "\"LOCK_BID\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Plan.js",
+    "modelName": "Plan",
+    "collection": "plans",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "planImage",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planDescription",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "count",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subscriptionAdded",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "price",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "durationDays",
+        "type": "Number",
+        "ref": null,
+        "def": "365",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planType",
+        "type": "String",
+        "ref": null,
+        "def": "\"custom\"",
+        "required": false,
+        "enums": [
+          "monthly",
+          "six_months",
+          "yearly",
+          "custom"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "isActive",
+        "type": "Boolean",
+        "ref": null,
+        "def": "true",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planFor",
+        "type": "String",
+        "ref": null,
+        "def": "\"trader\"",
+        "required": false,
+        "enums": [
+          "trader",
+          "farmer"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "userType",
+        "type": "String",
+        "ref": null,
+        "def": "\"all\"",
+        "required": false,
+        "enums": [
+          "all",
+          "...Object.values(USER_TYPE_VALUES)"
+        ],
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Product.js",
+    "modelName": "Product",
+    "collection": "products",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "productTitle",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "categoryId",
+        "type": "ObjectId",
+        "ref": "Category",
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "categoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subcategoryId",
+        "type": "ObjectId",
+        "ref": "Subcategory",
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subcategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subsubcategoryId",
+        "type": "ObjectId",
+        "ref": "Subsubcategory",
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subsubcategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "vendorName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "vendorId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "weightUnitId",
+        "type": "ObjectId",
+        "ref": "WeightUnit",
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "weightUnitName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "quantity",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "availableQuantity",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "pricePerUnit",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "advancePayment",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "postHarvestProcess",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "beanSize",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "beanShape",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "cropYear",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "scaScore",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "moisture",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "maxDefects",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "minDefects",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "packagingForShipment",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "minimumQuantity",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "country",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "state",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "cityDistrict",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "pincode",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "talukVillage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "address",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "Certifications",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "Cupping_Notes",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "altitude",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "altitudeType",
+        "type": "String",
+        "ref": null,
+        "def": "\"meter\"",
+        "required": false,
+        "enums": [
+          "meter",
+          "feet"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "availableDate",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "productImages",
+        "type": "[String]",
+        "ref": null,
+        "def": "[",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "agreeTermsAndCondition",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "isLocked",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "lockedBy",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "lockExpiresAt",
+        "type": "Date",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "fetureProduct",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "productFile",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "soldFile",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "sellingQuantity",
+        "type": "Number",
+        "ref": null,
+        "def": "0",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "sellingDate",
+        "type": "Date",
+        "ref": null,
+        "def": "Date.now",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidActive",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidActivatedAt",
+        "type": "Date",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "productvideofile",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"Inactive\"",
+        "required": false,
+        "enums": [
+          "Active",
+          "Inactive",
+          "Sold"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "isFeatured",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "featuredAt",
+        "type": "Date",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Subcategory.js",
+    "modelName": "Subcategory",
+    "collection": "subcategories",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "categoryId",
+        "type": "ObjectId",
+        "ref": "Category",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "categoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subcategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subsubcategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subcategoryImage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Subsubcategory.js",
+    "modelName": "SubSubcategory",
+    "collection": "subsubcategories",
+    "timestamps": false,
+    "fields": [
+      {
+        "name": "categoryId",
+        "type": "ObjectId",
+        "ref": "Category",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "categoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subcategoryId",
+        "type": "ObjectId",
+        "ref": "Subcategory",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subcategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subsubcategoryName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "subsubcategoryImage",
+        "type": "String",
+        "ref": null,
+        "def": "\"\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "createdAt",
+        "type": "Date",
+        "ref": null,
+        "def": "Date.now",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Trader.js",
+    "modelName": "Trader",
+    "collection": "traders",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "userType",
+        "type": "String",
+        "ref": null,
+        "def": "'trader_company'",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "email",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": true,
+        "index": false
+      },
+      {
+        "name": "password",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "mobileNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "country",
+        "type": "String",
+        "ref": null,
+        "def": "\"India\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "state",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "district",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "townVillage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "pincode",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "address",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "termsAccepted",
+        "type": "Boolean",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "firstName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "lastName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarFront",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarBack",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "businessName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "panNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "gstNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "panImage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "gstImage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "registrationDocs",
+        "type": "String[]",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "gstVerifiedData",
+        "type": "Object",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidLimit",
+        "type": "Number",
+        "ref": null,
+        "def": "5",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"Inactive\"",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "fcmToken",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "profileData",
+        "type": "Mixed",
+        "ref": null,
+        "def": "{",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "deletionRequested",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "deletionRequestedAt",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "deletionStatus",
+        "type": "String",
+        "ref": null,
+        "def": "\"active\"",
+        "required": false,
+        "enums": [
+          "active",
+          "pending_deletion",
+          "deleted"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarVerified",
+        "type": "Boolean",
+        "ref": null,
+        "def": "false",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarVerifiedAt",
+        "type": "Date",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarDob",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarGender",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarAddress",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarDistrict",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarState",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarPincode",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarPhoto",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "aadhaarNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "profileImage",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "TraderSubscription.js",
+    "modelName": "TraderSubscription",
+    "collection": "tradersubscriptions",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "traderId",
+        "type": "ObjectId",
+        "ref": "Trader",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planId",
+        "type": "ObjectId",
+        "ref": "Plan",
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "planName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "amount",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "bidCount",
+        "type": "Number",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "razorpayOrderId",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "razorpayPaymentId",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "razorpaySignature",
+        "type": "String",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "ref": null,
+        "def": "\"pending\"",
+        "required": false,
+        "enums": [
+          "pending",
+          "completed",
+          "failed"
+        ],
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "durationDays",
+        "type": "Number",
+        "ref": null,
+        "def": "30",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "expiresAt",
+        "type": "Date",
+        "ref": null,
+        "def": "null",
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Vendoruser.js",
+    "modelName": "Vendor",
+    "collection": "vendors",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "name",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "email",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": true,
+        "index": false
+      },
+      {
+        "name": "phone",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "password",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "companyName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "companyAddress",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "gstNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "panNumber",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "businessType",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "website",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "description",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      },
+      {
+        "name": "companyLogo",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": false,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "file": "Weightunit.js",
+    "modelName": "WeightUnit",
+    "collection": "weightunits",
+    "timestamps": true,
+    "fields": [
+      {
+        "name": "weightUnitName",
+        "type": "String",
+        "ref": null,
+        "def": null,
+        "required": true,
+        "enums": null,
+        "unique": false,
+        "index": false
+      }
+    ],
+    "indexes": []
+  }
+]

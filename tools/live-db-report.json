@@ -1,0 +1,724 @@
+{
+  "database": "test",
+  "collections": [
+    {
+      "name": "accountdeletionrequests",
+      "count": 22,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "userId_1",
+          "key": {
+            "userId": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "admins",
+      "count": 1,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "banners",
+      "count": 2,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "bids",
+      "count": 19,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "bidtimes",
+      "count": 1,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "categories",
+      "count": 2,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "coupons",
+      "count": 0,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "couponCode_1",
+          "key": {
+            "couponCode": 1
+          },
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "dailymarketcategories",
+      "count": 6,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "dailymarketprices",
+      "count": 81,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "deleteusers",
+      "count": 0,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "emailotps",
+      "count": 0,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "email_1",
+          "key": {
+            "email": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "expiresAt_1",
+          "key": {
+            "expiresAt": 1
+          },
+          "unique": false,
+          "ttl": 0
+        }
+      ]
+    },
+    {
+      "name": "farmerbanners",
+      "count": 2,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "farmers",
+      "count": 120,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "farmersubscriptions",
+      "count": 25,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "razorpayOrderId_1",
+          "key": {
+            "razorpayOrderId": 1
+          },
+          "unique": true
+        },
+        {
+          "name": "appleTransactionId_1",
+          "key": {
+            "appleTransactionId": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "favorites",
+      "count": 24,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "userId_1_productId_1",
+          "key": {
+            "userId": 1,
+            "productId": 1
+          },
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "inappnotifications",
+      "count": 17,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "userId_1",
+          "key": {
+            "userId": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "notificationType_1",
+          "key": {
+            "notificationType": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "status_1",
+          "key": {
+            "status": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "notifyTo_1",
+          "key": {
+            "notifyTo": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "notifyTo_1_createdAt_-1",
+          "key": {
+            "notifyTo": 1,
+            "createdAt": -1
+          },
+          "unique": false
+        },
+        {
+          "name": "createdAt_1",
+          "key": {
+            "createdAt": 1
+          },
+          "unique": false,
+          "ttl": 2592000
+        }
+      ]
+    },
+    {
+      "name": "marketpricetimes",
+      "count": 1,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "otps",
+      "count": 1,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "mobileNumber_1",
+          "key": {
+            "mobileNumber": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "expiresAt_1",
+          "key": {
+            "expiresAt": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "payments",
+      "count": 6,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "plans",
+      "count": 2,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "count": 3,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "requirements",
+      "count": 10,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "count": 1,
+      "inCode": false,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "subcategories",
+      "count": 9,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "subsubcategories",
+      "count": 8,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "traders",
+      "count": 24,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "email_1",
+          "key": {
+            "email": 1
+          },
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "tradersubscriptions",
+      "count": 12,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    },
+    {
+      "name": "vendors",
+      "count": 0,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        },
+        {
+          "name": "email_1",
+          "key": {
+            "email": 1
+          },
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "weightunits",
+      "count": 4,
+      "inCode": true,
+      "indexes": [
+        {
+          "name": "_id_",
+          "key": {
+            "_id": 1
+          },
+          "unique": false
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "type": "unused_fields",
+      "collection": "farmers",
+      "fields": [
+        "panImage",
+        "gstVerifiedData",
+        "currentPlanId",
+        "planDurationDays",
+        "aadhaarVerifiedAt",
+        "aadhaarName",
+        "aadhaarDob",
+        "aadhaarGender",
+        "aadhaarAddress",
+        "aadhaarDistrict",
+        "aadhaarState",
+        "aadhaarPhoto",
+        "aadhaarNumber"
+      ]
+    },
+    {
+      "type": "unused_fields",
+      "collection": "traders",
+      "fields": [
+        "panNumber",
+        "panImage",
+        "gstVerifiedData",
+        "aadhaarVerifiedAt",
+        "aadhaarName",
+        "aadhaarDob",
+        "aadhaarGender",
+        "aadhaarAddress",
+        "aadhaarDistrict",
+        "aadhaarState",
+        "aadhaarPincode",
+        "aadhaarPhoto",
+        "aadhaarNumber"
+      ]
+    },
+    {
+      "type": "unused_fields",
+      "collection": "products",
+      "fields": [
+        "subsubcategoryId",
+        "subsubcategoryName",
+        "lockedBy",
+        "lockExpiresAt",
+        "sellingDate",
+        "bidActivatedAt",
+        "featuredAt"
+      ]
+    },
+    {
+      "type": "email_integrity",
+      "collection": "farmers",
+      "duplicateGroups": 0,
+      "documentsWithoutEmail": 3
+    },
+    {
+      "type": "enum_drift",
+      "fields": [
+        {
+          "collection": "farmersubscriptions",
+          "field": "status",
+          "allowed": [
+            "pending",
+            "completed",
+            "expired",
+            "cancelled"
+          ],
+          "present": [
+            "active",
+            "completed",
+            "pending"
+          ],
+          "invalid": [
+            {
+              "value": "active",
+              "docs": 9
+            }
+          ]
+        },
+        {
+          "collection": "plans",
+          "field": "userType",
+          "allowed": [
+            "all",
+            "coffee_grower",
+            "fpo_company",
+            "trader_company",
+            "curer_company",
+            "other_individual"
+          ],
+          "present": [
+            "Individual",
+            "coffee_grower"
+          ],
+          "invalid": [
+            {
+              "value": "Individual",
+              "docs": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orphaned_refs",
+      "collection": "bids",
+      "field": "userId",
+      "distinct": 4,
+      "count": 3
+    },
+    {
+      "type": "orphaned_refs",
+      "collection": "products",
+      "field": "vendorId",
+      "distinct": 1,
+      "count": 0
+    },
+    {
+      "type": "bid_status_spread",
+      "spread": [
+        {
+          "status": "rejected",
+          "count": 14
+        },
+        {
+          "status": "vendor_rejected",
+          "count": 2
+        },
+        {
+          "status": "admin_approved",
+          "count": 2
+        },
+        {
+          "status": "vendor_accepted",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "enums": {
+    "checked": 27,
+    "drift": [
+      {
+        "collection": "farmersubscriptions",
+        "field": "status",
+        "allowed": [
+          "pending",
+          "completed",
+          "expired",
+          "cancelled"
+        ],
+        "present": [
+          "active",
+          "completed",
+          "pending"
+        ],
+        "invalid": [
+          {
+            "value": "active",
+            "docs": 9
+          }
+        ]
+      },
+      {
+        "collection": "plans",
+        "field": "userType",
+        "allowed": [
+          "all",
+          "coffee_grower",
+          "fpo_company",
+          "trader_company",
+          "curer_company",
+          "other_individual"
+        ],
+        "present": [
+          "Individual",
+          "coffee_grower"
+        ],
+        "invalid": [
+          {
+            "value": "Individual",
+            "docs": 1
+          }
+        ]
+      }
+    ]
+  }
+}
